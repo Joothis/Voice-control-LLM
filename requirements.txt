@@ -1,0 +1,9 @@
+gradio
+langchain
+langchain-community
+ollama
+python-dotenv
+pvporcupine
+sounddevice
+faster-whisper
+TTS
